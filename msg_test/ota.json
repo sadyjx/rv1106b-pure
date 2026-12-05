@@ -1,0 +1,15 @@
+{
+    "head": {
+        "from_topic": "/hc/dev/8c:5c:53:18:38:7d",
+        "method": 768,
+        "req_id": "00000000-0000-4000-8000-000000000300",
+        "sign": "-1",
+        "ts": "1610261182162",
+        "project_code": "rv1106b"
+    },
+    "body": {
+        "url": "https://lanq.fun/aesp/file/32051590-d768-11f0-a32b-edda4d69f724.tar",
+        "app_ver": "1.0.1",
+        "md5_sum": "dd107856b09f6d733688f465b74b8074"
+    }
+}

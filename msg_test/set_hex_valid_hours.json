@@ -1,0 +1,13 @@
+{
+    "head": {
+        "from_topic": "/hc/dev/E4:34:AF:33:44:FE",
+        "method": 544,
+        "req_id": "00000000-0000-4000-8000-000000000220",
+        "sign": "-1",
+        "ts": "1745616000000",
+        "project_code": "abc12345"
+    },
+    "body": {
+        "hex_valid_hours": 20
+    }
+}

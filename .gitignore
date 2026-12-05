@@ -1,0 +1,8 @@
+.vscode
+build
+install
+pack
+.cache
+rv1106b_protocol
+image-*.tar.gz
+*.pdf

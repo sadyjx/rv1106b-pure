@@ -1,0 +1,55 @@
+CompileFlags:
+  Add:
+    - "-std=c++17"
+    - "-x"
+    - "c++"
+    - "-I/home/yjx/rv1106b/rv1106b/project/include"
+    - "-I/home/yjx/rv1106b/rv1106b"
+    - "-I/home/yjx/rv1106b/rv1106b/utils"
+    - "-I/home/yjx/rv1106b/rv1106b/3rdparty/rknpu2/include"
+    - "-I/home/yjx/rv1106b/rv1106b/common"
+    - "-I/home/yjx/rv1106b/rv1106b/common/isp3.x"
+    - "-I/home/yjx/rv1106b/rv1106b/include"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rknn"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/uAPI2"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/common"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/xcore"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/algos"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/iq_parser"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/iq_parser_v2"
+    - "-I/home/yjx/rv1106b/rv1106b/include/rkaiq/smartIr"
+    - "-I/home/yjx/rv1106b/rv1106b/lib/mosquitto/include"
+    - "-I/home/yjx/rv1106b/rv1106b/lib/libhv/include"
+    - "-I/home/yjx/rv1106b/rv1106b/lib/serial/include"
+    - "-I/home/yjx/rv1106b/rv1106b/lib/rtmpdump/include"
+    - "-I/home/yjx/rv1106b/rv1106b/project/src"
+    - "-I/home/yjx/rv1106b/rv1106b/rknn_crypto"
+    - "-I/home/yjx/rv1106b/rv1106b/project"
+    - "-I/home/yjx/rv1106b/rv1106b/include/opencv4"
+    - "-Wno-attributes"
+    - "-Wno-write-strings"
+    - "-Wno-psabi"
+    - "-DRV1106_1103"
+  Remove:
+    - "-g0"
+    - "-ffunction-sections"
+    - "-fdata-sections"
+    - "-Os"
+    - "-s"
+    - "-Wl,--gc-sections"
+    - "-flto*"
+    - "-ffunction-sections -fdata-sections"
+    - "-Wl,-rpath-link,*"
+    - "-mfloat-abi=*"
+    - "-march=*"
+    - "/home/yjx/rv1106b/rv1106_1103-sdk/tools/linux/toolchain/arm-rockchip831-linux-uclibcgnueabihf/bin/*"
+
+Diagnostics:
+  UnusedIncludes: Strict
+  ClangTidy:
+    Remove: [modernize-*]
+
+Index:
+  Background: Build
+  StandardLibrary: Yes

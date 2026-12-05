@@ -1,0 +1,34 @@
+{
+    "head": {
+        "from_topic": "/hc/cl/e8:f4:94:52:37:cc",
+        "method": 537,
+        "req_id": "00000000-0000-4000-8000-000000000123",
+        "sign": "-1",
+        "ts": "1610261182162",
+        "project_code": "abc12345"
+    },
+    "body": {
+        "rect": {
+            "x": 100,
+            "y": 100,
+            "w": 640,
+            "h": 480
+        },
+        "box_id": 1,
+        "enable_img": true,
+        "enable_led": false,
+        "mobile_ip": "192.168.31.199",
+        "project_code": "abc12345",
+        "ssid": "sadyjx",
+        "password": "aihh26..",
+        "ap_ssid": "test_ap",
+        "ap_password": "test_ap_password",
+        "host": "lanq.fun",
+        "enable_box": true,
+        "enable_rtmp": true,
+        "enable_camera_scan": true,
+        "camera_scan_period": 60,
+        "camera_scan_way": 1,
+        "camera_scan_keywords": ["Hikvision", "Dahua"]
+    }
+}
